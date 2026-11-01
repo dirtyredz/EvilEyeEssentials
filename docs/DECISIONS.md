@@ -33,8 +33,9 @@ archived in the report. `/evileye_essentials import ftb dry_run` shows the verdi
 
 ## 2026-11-01 - Inventory sidebar buttons are rebuilt in Evil Eye Client
 
-FTB Library supplied the inventory sidebar buttons and is the reason it stays in the pack. They are client
-UI, so they are rebuilt in Evil Eye Client and this mod stays server-only (no payloads, no client code).
+FTB Library supplied the inventory sidebar buttons, the only reason left to keep it once FTB Essentials goes.
+They are client UI, so they are rebuilt in Evil Eye Client and this mod keeps no client code and no payloads
+(messages are translatable with English fallbacks; the pack installs it on both sides for its language file).
 Dropping FTB Library is therefore a pack change that lands with both mods.
 
 ## 2026-11-01 - Replace FTB Essentials and FTB Library with an owned mod
