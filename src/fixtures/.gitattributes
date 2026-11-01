@@ -1,0 +1,2 @@
+# Real FTB Essentials files keep their exact bytes (CRLF), so fixture checksums match the source world.
+*.snbt -text

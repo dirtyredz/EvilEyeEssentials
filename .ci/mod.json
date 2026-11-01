@@ -1,0 +1,39 @@
+{
+  "modId": "evileye_essentials",
+  "mainPackage": "io.github.dirtyredz.evileyeessentials",
+  "profile": "neoforge-1.21.1",
+  "releaseBranch": "main",
+  "datagen": false,
+  "gametests": true,
+  "packSide": "both",
+  "jar": {
+    "requiredEntries": [
+      "META-INF/LICENSE",
+      "META-INF/neoforge.mods.toml",
+      "assets/evileye_essentials/lang/en_us.json",
+      "data/evileye_essentials/tags/block/ignore_rtp.json",
+      "data/evileye_essentials/tags/worldgen/biome/ignore_rtp.json"
+    ],
+    "forbiddenEntries": [
+      "META-INF/mods.toml",
+      "data/evileye_essentials/structure/**",
+      "ftb/**",
+      "**/*GameTests.class",
+      "**/GameTestFixtures.class",
+      "**/FtbImportReportTool.class"
+    ],
+    "manifestExcludes": [
+      "MixinConfigs"
+    ],
+    "entryContains": [
+      {
+        "entry": "META-INF/neoforge.mods.toml",
+        "contains": "modId=\"evileye_essentials\""
+      },
+      {
+        "entry": "META-INF/LICENSE",
+        "contains": "MIT License"
+      }
+    ]
+  }
+}

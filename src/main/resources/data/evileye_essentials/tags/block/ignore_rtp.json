@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:leaves",
+    "minecraft:bedrock",
+    {
+      "id": "#ftbessentials:ignore_rtp",
+      "required": false
+    }
+  ]
+}
