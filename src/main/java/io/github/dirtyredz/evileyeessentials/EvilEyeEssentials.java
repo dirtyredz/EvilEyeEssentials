@@ -27,6 +27,7 @@ public final class EvilEyeEssentials {
         modBus.addListener(ModConfigEvent.Loading.class, EssentialsConfig::onConfigEvent);
         modBus.addListener(ModConfigEvent.Reloading.class, EssentialsConfig::onConfigEvent);
 
+        io.github.dirtyredz.evileyeessentials.integration.settings.EssentialsSettingsProvider.register(modBus);
         EssentialsStorage.register();
         ServerImport.register();
         EssentialsPermissions.register();

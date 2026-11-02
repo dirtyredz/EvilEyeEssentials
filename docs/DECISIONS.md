@@ -46,3 +46,8 @@ than dropped, keeping command names, permission levels, config defaults and the 
 existing habits and saved boosts carry over. Unsupported on purpose: FTB Team Bases integration, command
 namespaces, FTB Ranks as a source (NeoForge's permission API replaces it). One owned state file with a
 schema version replaces FTB's per-player SNBT files.
+
+
+## 2026-11-02 - Contribute settings without duplicating transport
+
+Essentials contributes its registered COMMON spec, validation and lifecycle metadata to optional Tweaks. It remains independently playable without that service. This avoids a sibling compile dependency and a second editing engine. Whole proposed-state validation enforces RTP minimum <= maximum. Command registration captures remain distinct from stored values; no command-tree rebuilding or automatic import is triggered by Apply. The client screen uses original vanilla rendering and needs no Modern UI dependency.

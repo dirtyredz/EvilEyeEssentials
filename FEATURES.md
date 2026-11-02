@@ -88,3 +88,8 @@ read-only and is never overwritten.
 Not carried over: FTB Team Bases integration, `register_to_namespace` command namespaces, FTB Ranks as a
 permission source (NeoForge's permission API replaces it), and FTB Library's inventory sidebar buttons
 (rebuilt in Evil Eye Client).
+
+
+## Settings editing (0.2.0)
+
+With updated Tweaks and Evil Eye Client, every registered setting is searchable in the Evil Eye screen. COMMON changes affect this installation's worlds or the dedicated server instance. The host or level-2 operator may edit; other players inspect read-only server values. Defaults, timers and limits apply to the next decision, subject to external permission overrides and already-scheduled warmups. Command enabled switches and captured RTP minimum/maximum need the next server/world start. The import switch applies only at server start; Apply never imports data. Homes, kits and other saved state are outside this editor.

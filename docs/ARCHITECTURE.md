@@ -63,3 +63,8 @@ failed or dry run writes nothing but `last-report.json` for blocked/failed real 
 saved fly/god each tick. `DisplayNames` sets chat and tab names through NeoForge name events. `ChatMutes`
 drops chat from muted players. `VirtualMenus` opens vanilla menus bound to the player (workstations skip the
 block-still-there check; inputs drop on close), so the server validates all clicks.
+
+
+## Optional settings provider
+
+With updated Tweaks, the registered COMMON spec is offered to its allowlisted settings service via IMC using JDK and NeoForge types. Tweaks owns transport, permissions, revisions and saves. The provider validates full proposed RTP distances before mutation. Commands remain unchanged: enabled groups and RTP minimum/maximum are captured at registration, and effective values remain distinct from new stored values until the lifecycle boundary. Saving the import switch never runs the importer. Without Tweaks, Essentials operates normally but remote settings editing is unavailable.

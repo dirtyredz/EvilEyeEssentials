@@ -1,0 +1,5 @@
+{
+  "teleportation.rtp.minDistance": "Needs server/world restart: command registration captures minimum distance",
+  "teleportation.rtp.maxDistance": "Needs server/world restart: command registration captures maximum distance",
+  "import.ftbOnServerStart": "Needs next server start; Apply never runs an import"
+}

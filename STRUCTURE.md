@@ -56,3 +56,8 @@ Code map. Behaviour: [FEATURES.md](FEATURES.md). Design: [docs/ARCHITECTURE.md](
 `migration/ftb` depends on `storage` and `config` only; nothing depends on it except `commands/ImportCommands`
 and the bootstrap. `EssentialsState`, `KitCooldown`, `DimensionRules`, `Durations`, `FtbSnbt`, `FtbConversion`,
 `FtbValidation` and `ImportMerge` import no live server state and are unit-tested directly.
+
+
+## Settings provider (0.2.0)
+
+`integration/settings/EssentialsSettingsProvider` contributes the registered spec, activation contracts, validation and captured effective values to optional Tweaks through IMC. It captures command/RTP state at command registration and import state at server start. `config/EssentialsSettingsValidation` validates the complete proposed RTP min/max relationship. There is no second network service or sibling compile dependency.

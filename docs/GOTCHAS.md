@@ -30,3 +30,8 @@
   `<world>/serverconfig/ftbessentials.snbt` and found six differences (home max 1 vs 3, cooldowns 10/30 vs 60,
   `/rtp` on vs off): the pack's `defaultconfigs/ftbessentials-server.snbt` never reached the converted world.
   Evil Eye Essentials ships the pack's intended values; the report lists the differences, it does not copy them.
+
+
+## Stored versus active settings
+
+RTP minimum/maximum are captured by command registration, just like command enabled switches; broad live-reload claims exclude both. A dedicated-server restart cannot be replaced by reconnecting. The import flag is only consulted by the startup hook; saving it must not invoke that hook. Live warmup changes affect future decisions, not existing scheduled work. The optional Tweaks provider preserves COMMON instance-wide scope.

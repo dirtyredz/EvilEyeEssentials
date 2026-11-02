@@ -25,6 +25,7 @@ public final class EssentialsCommands {
     }
 
     public static void register(CommandDispatcher<CommandSourceStack> dispatcher) {
+        io.github.dirtyredz.evileyeessentials.integration.settings.EssentialsSettingsProvider.captureCommands();
         EssentialsSettings settings = EssentialsConfig.settings();
         HomeCommands.register(dispatcher, settings);
         WarpCommands.register(dispatcher, settings);
