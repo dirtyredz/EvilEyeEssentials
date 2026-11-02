@@ -59,6 +59,7 @@ public final class EssentialsSettingsProvider {
         Map<String,Object> provider=Map.of("spec",EssentialsConfig.SPEC,
             "validate",(Function<Map<String,Object>,String>)EssentialsSettingsValidation::validate,
             "activation",(Function<String,String>)EssentialsSettingsProvider::activation,
+            "reconcile",(Runnable)EssentialsConfig::reload,
             "effective",(Supplier<Map<String,Object>>)()->effective);
         InterModComms.sendTo("evileye_tweaks","settings_provider_v1",()->provider);
     }

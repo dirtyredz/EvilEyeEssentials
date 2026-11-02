@@ -93,6 +93,10 @@ public final class EssentialsConfig {
             settings = read();
         }
     }
+    /** Recovery after a failed save reconciles disk values without triggering startup work. */
+    public static void reload() {
+        if (SPEC.isLoaded()) settings = read();
+    }
 
     private static void defineSection(ModConfigSpec.Builder builder, String section, EssentialsSettings d) {
         for (Feature feature : Feature.values()) {
